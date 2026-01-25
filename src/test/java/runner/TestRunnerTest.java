@@ -9,6 +9,7 @@ import org.junit.runner.RunWith;
 @CucumberOptions(
         features = "src/test/resources/Features",
         glue = "stepDefinitions",
+        tags = "@raj123",
         plugin = {"pretty", "html:target/cucumber-report.html"},
         monochrome = true
 )
