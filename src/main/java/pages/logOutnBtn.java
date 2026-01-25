@@ -13,7 +13,7 @@ public class logOutnBtn {
         common=new commonBTN(driver);
     }
 
-    By logOutBtn= By.xpath("//*[@id='logout_sidebar_linksu']");
+    By logOutBtn= By.xpath("//*[@id='logout_sidebar_link']");
 
     public void clickLogOutBtn(){
         common.clickMiddleBtn();
